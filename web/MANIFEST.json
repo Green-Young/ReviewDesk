@@ -1,0 +1,154 @@
+{
+  "schema": "ReviewDesk-public-beta-v1",
+  "status": "public-beta",
+  "license": "MIT",
+  "application_sha256": "53ee16628f69b24668ab7b8cb456eb107600e1c263fb58e6e2f46d3114f3ee6a",
+  "entries": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size": 965,
+      "sha256": "efdc1c6b09d8d7badb5ffd11d9c59e9e6638aed1e5a7cea33b81981428f7fb99"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/workflow_request.md",
+      "size": 535,
+      "sha256": "8ac3ec5b0455db7468156140bd6d9823482d20745fda12105a8fc3aa23d97db3"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 2005,
+      "sha256": "dab1213089fc174a2cfde39d8f0f1d9c51b42a358812a01e08ffe1e1b41ecd5a"
+    },
+    {
+      "path": "index.html",
+      "size": 946044,
+      "sha256": "53ee16628f69b24668ab7b8cb456eb107600e1c263fb58e6e2f46d3114f3ee6a"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1094,
+      "sha256": "820eef7fc4afff421ae55367cf4b38c5721c019c591df92798b6122bdb8a96de"
+    },
+    {
+      "path": "media/reviewdesk-proof-en.gif",
+      "size": 2137550,
+      "sha256": "d41bb242b4be7b4de8c284fea0491268c6c12cd5f1b03e8b74f7c87082bc030f"
+    },
+    {
+      "path": "media/reviewdesk-proof.gif",
+      "size": 2121078,
+      "sha256": "080bd041ca00672c95ebc344a8f5f24f419d130c25843507eb467d6077685a78"
+    },
+    {
+      "path": "media/workflow-demo-en.mp4",
+      "size": 3725273,
+      "sha256": "dc6f500065111fbfa5ee399e7843a17c931274f8d299132b1e85ce0fb08bd304"
+    },
+    {
+      "path": "media/workflow-demo.mp4",
+      "size": 3687285,
+      "sha256": "28f936a8b1b8a00f12cf677b83e105050d87928bc366c25c0d57fa72cb00c23a"
+    },
+    {
+      "path": "PRD.md",
+      "size": 8972,
+      "sha256": "138e8f18e7d50c47de124b7e3029a0ed6f0affd79432c97ec6ed21269aa4455c"
+    },
+    {
+      "path": "README.md",
+      "size": 5438,
+      "sha256": "3ef1479a337cfebc9300b8efac3ee980430e9a74a760be15cba7d0263408eaa6"
+    },
+    {
+      "path": "README.txt",
+      "size": 8374,
+      "sha256": "24e882d068a3dd2fa7c32070ad7c3d265012181f1b0f1f6e23569b665e93dca4"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "size": 4338,
+      "sha256": "ba90f80d51d5afa668cc2a3250bb1ac5ebdbb113f40fa61d117cadfbd839f5f3"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size": 19,
+      "sha256": "cfa2186c0470feac813f1ac67c71e54a53021ec949026946255874958d245e82"
+    },
+    {
+      "path": "RIGHTS_AND_RELEASE.md",
+      "size": 1840,
+      "sha256": "ad19455b05b2df3ff199b5ad8731449df8c5c07946b9dc7b50409b11d344e119"
+    },
+    {
+      "path": "sample/01_original.mp4",
+      "size": 501788,
+      "sha256": "6de83a6d5fa65f0bd2dac54d4fea3784bee408590de6e2a28be74c234bbc301f"
+    },
+    {
+      "path": "sample/01_original.srt",
+      "size": 176,
+      "sha256": "0fe86081702fa8f9242cd8c24bab2b51c39e34bdde0f62fb1ee781ee4189aa3b"
+    },
+    {
+      "path": "sample/02_revision.mp4",
+      "size": 489293,
+      "sha256": "b570aeec99432a5d3d61565ab03ea99ceb196d1a01fc825c0d62c28922717bdb"
+    },
+    {
+      "path": "sample/02_revision.srt",
+      "size": 243,
+      "sha256": "f18aa32c2278dfe134f4e8a1389effc3e314ad48900c0d698c3576ceb57dc62f"
+    },
+    {
+      "path": "sample/complete_report.html",
+      "size": 175825,
+      "sha256": "1961d05659ae8241ef0fd6c90a87db23656888b7c85edfeb56496d3413e11695"
+    },
+    {
+      "path": "sample/customer_review.html",
+      "size": 37434,
+      "sha256": "60893a374165488c2a308faa092ade8d92863e039f2ff3d93ee13c48ba73892b"
+    },
+    {
+      "path": "sample/example_review.zip",
+      "size": 167454,
+      "sha256": "b91ff91d4c51e028bf57e567eab6e900ab60638f4b1fc19f8e8816dba6e885be"
+    },
+    {
+      "path": "sample/preview.png",
+      "size": 208822,
+      "sha256": "5529d463ebc72dfd3edffa353fd03ffd07e0984d54dd8f6cfd576b58aaf18174"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 1926,
+      "sha256": "f6b5814124b8f077bd258c41a8bef901fc138c68d765e3373dca243ef816dfca"
+    },
+    {
+      "path": "smoke_reviewdesk.py",
+      "size": 6285,
+      "sha256": "7e1347f1b3132c0f11f8c1c692dcbf2b79f8552f942e7bfd48e1e123113297ad"
+    },
+    {
+      "path": "SOURCES.md",
+      "size": 823,
+      "sha256": "9be07ff93e12dbd105f596d9410eec07f4e9583e0efaf382e5a15f87d12ed59b"
+    },
+    {
+      "path": "START_EN.html",
+      "size": 7399,
+      "sha256": "c647dbf199cce321e5731bed8602f5bcfb7d96dbc36df13c349716ed35eac884"
+    },
+    {
+      "path": "verify_package.py",
+      "size": 15008,
+      "sha256": "61a78e333b3e9d6ee14e2b9ffefa5a6766cb672ce4c3eb5a73a3702fab2e1f53"
+    },
+    {
+      "path": "开始使用.html",
+      "size": 6706,
+      "sha256": "cd6f4e5c007b5b16c16a630272b78fde738a461de5c65137d9a68cde3775421a"
+    }
+  ],
+  "application_version": "R103"
+}

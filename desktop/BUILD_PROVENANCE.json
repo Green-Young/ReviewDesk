@@ -1,0 +1,72 @@
+{
+  "sdk": "8.0.428",
+  "sdk_linux_x64_sha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "runtime": "8.0.34",
+  "target": "win-x64",
+  "configuration": "Release",
+  "package_lock": "packages.lock.json",
+  "nuget_source": "https://api.nuget.org/v3/index.json",
+  "packages": [
+    {
+      "package": "microsoft.aspnetcore.app.runtime.win-x64.8.0.34.nupkg",
+      "bytes": 12205329,
+      "sha256": "c968d893eaf83b68a1cec2765a639ffa2d0df2f765f2fa675dc8234b76ef3493",
+      "nuget_content_sha512": "ET5RAxfgTuXDnRzCtqQ/0j7wKoz8BF1V82mNlWI8rSTNE5wAWUvCZXuASBBMQ8rtXIZUKaE+qr4D5g//1TT0IA=="
+    },
+    {
+      "package": "microsoft.net.illink.tasks.8.0.34.nupkg",
+      "bytes": 1444535,
+      "sha256": "ee9ae4ff0d2123d8acd59f6db9a51f0ec0883c5b23dcb926f96d10238c1707ae",
+      "nuget_content_sha512": "lInHviNuYNBhtrdVSl2qhL/fkr7WebqOWy345KB/0T2KBA00FDKbLLrBjFVBnDmip+9iFx0QSwpE7QWU2LQreQ=="
+    },
+    {
+      "package": "microsoft.netcore.app.host.win-x64.8.0.34.nupkg",
+      "bytes": 5477470,
+      "sha256": "8ce8729f8acad25ec331e810a31fd54761cc76d9c073bcd65bc2cbe4eb4e9eee",
+      "nuget_content_sha512": "LL28BkGTJlcDiyoGmG1hWlmq077vOA874a4LVmwpLVXGTwDRujrY1dRx59y6AyEtvguv9wO2uLA9o9AWyfkBBA=="
+    },
+    {
+      "package": "microsoft.netcore.app.runtime.win-x64.8.0.34.nupkg",
+      "bytes": 36224794,
+      "sha256": "8924cfef40729b5e5eb75112146626c0b81e45d29436917d32c311c3f795d205",
+      "nuget_content_sha512": "2D7qUIN9TJng4jYaOuHj0WersRfDHCH4/iQuzingKe92cCaNRkXorMG6tMWQ0J5LE1EAdYbwJAnclaQ8pZWMbA=="
+    },
+    {
+      "package": "microsoft.web.webview2.1.0.4443.33.nupkg",
+      "bytes": 9863386,
+      "sha256": "a570cb0767db31c525040c4f889aa32cedbd71ff92d5fc2e0e98b85f9530d44b",
+      "nuget_content_sha512": "iNDOkbiSHNefKVZGSZcs6gMuyCIAd874TL/OIjkQV0Bh40VZDe08eBF/DNA1DAWnvnQqpVyHbj2LGdP4NKpwOQ=="
+    },
+    {
+      "package": "microsoft.windowsdesktop.app.ref.8.0.34.nupkg",
+      "bytes": 4447537,
+      "sha256": "5989566e437b7f1b1d9bb3c3ff4118a6b7306de6e58edff6d342afa9bfe032c0",
+      "nuget_content_sha512": "UISCbhNgSKCm49ALTxG2P7XmQAB5z+wZGbuvBU9Dm8xrjS1Zv1c6jHBUrRchDPC/UJXXt1GKTbH1C7vJQu52BA=="
+    },
+    {
+      "package": "microsoft.windowsdesktop.app.runtime.win-x64.8.0.34.nupkg",
+      "bytes": 36842878,
+      "sha256": "3f522c10d9fd93f42035bfb9ad8ee8300ad8b634c5d00e409bff99dfbcec548f",
+      "nuget_content_sha512": "WjgOYA0JzIpUUgQsSRcXwtm+Tm+EaH7UuD97KxQfF176qXgzFi8WmNUQww725wkCDNJDoHWYfMtbvj2Dedl32A=="
+    }
+  ],
+  "embedded_app_sha256": "53ee16628f69b24668ab7b8cb456eb107600e1c263fb58e6e2f46d3114f3ee6a",
+  "cloud_exe_sha256": "794009e862f82453ecc13440d560ca52e0e2585b478bc755743c4a5d08365103",
+  "cloud_exe_bytes": 72376573,
+  "machine": "0x8664",
+  "subsystem": "Windows GUI",
+  "authenticode": "unsigned",
+  "embedded_notices": {
+    "WebView2-LICENSE.txt": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+    "WebView2-NOTICE.txt": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90",
+    "dotnet-host-LICENSE.txt": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
+    "dotnet-host-THIRD-PARTY-NOTICES.txt": "b60b2912da28eaa6518593c9e2efb5334ee062d3c42e80d8fdfa806b3dc52977",
+    "dotnet-runtime-LICENSE.txt": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
+    "dotnet-runtime-THIRD-PARTY-NOTICES.txt": "b60b2912da28eaa6518593c9e2efb5334ee062d3c42e80d8fdfa806b3dc52977",
+    "dotnet-sdk-ThirdPartyNotices.txt": "fb47c97d2919d9584f25564058f973de424da8b500d51b46e406391c6e9adca6",
+    "windowsdesktop-runtime-LICENSE.txt": "a89886665765362eb77e0f8e26602c924520041d1711b2eedc136434fe4d01ab"
+  },
+  "build_warning": "MSB3277 unused WebView2 WPF reference WindowsBase versions 4.0/5.0; WinForms publish completed",
+  "native_execution": "not performed on Linux; Windows exact-binary test required",
+  "resource_filter": "CoreWebView2WebResourceRequestSourceKinds.All"
+}
